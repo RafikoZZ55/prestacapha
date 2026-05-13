@@ -1,0 +1,35 @@
+[2026-05-13T10:08:13.746656+02:00] ps_checkout.INFO: ExecKernelCacheClearer: Successfully cleared cache for prod env admin [] {"process_id":24}
+[2026-05-13T10:08:20.084392+02:00] ps_checkout.INFO: ExecKernelCacheClearer: Successfully warmed up cache for admin env prod [] {"process_id":24}
+[2026-05-13T10:08:20.084630+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin-api env prod [] {"process_id":24}
+[2026-05-13T10:08:20.084683+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for front env prod [] {"process_id":24}
+[2026-05-13T10:08:20.085526+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin env dev [] {"process_id":24}
+[2026-05-13T10:08:20.085578+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin-api env dev [] {"process_id":24}
+[2026-05-13T10:08:20.085615+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for front env dev [] {"process_id":24}
+[2026-05-13T10:08:41.878303+02:00] ps_checkout.INFO: ExecKernelCacheClearer: Successfully cleared cache for prod env admin [] {"process_id":24}
+[2026-05-13T10:08:47.281568+02:00] ps_checkout.INFO: ExecKernelCacheClearer: Successfully warmed up cache for admin env prod [] {"process_id":24}
+[2026-05-13T10:08:47.281696+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin-api env prod [] {"process_id":24}
+[2026-05-13T10:08:47.281736+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for front env prod [] {"process_id":24}
+[2026-05-13T10:08:47.282517+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin env dev [] {"process_id":24}
+[2026-05-13T10:08:47.282562+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin-api env dev [] {"process_id":24}
+[2026-05-13T10:08:47.282594+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for front env dev [] {"process_id":24}
+[2026-05-13T10:08:51.915600+02:00] ps_checkout.INFO: ExecKernelCacheClearer: Successfully cleared cache for prod env admin [] {"process_id":24}
+[2026-05-13T10:08:58.068096+02:00] ps_checkout.INFO: ExecKernelCacheClearer: Successfully warmed up cache for admin env prod [] {"process_id":24}
+[2026-05-13T10:08:58.068202+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin-api env prod [] {"process_id":24}
+[2026-05-13T10:08:58.068239+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for front env prod [] {"process_id":24}
+[2026-05-13T10:08:58.069041+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin env dev [] {"process_id":24}
+[2026-05-13T10:08:58.069087+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin-api env dev [] {"process_id":24}
+[2026-05-13T10:08:58.069119+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for front env dev [] {"process_id":24}
+[2026-05-13T10:08:59.377156+02:00] ps_checkout.INFO: ExecKernelCacheClearer: Successfully cleared cache for prod env admin [] {"process_id":24}
+[2026-05-13T10:09:05.605980+02:00] ps_checkout.INFO: ExecKernelCacheClearer: Successfully warmed up cache for admin env prod [] {"process_id":24}
+[2026-05-13T10:09:05.606093+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin-api env prod [] {"process_id":24}
+[2026-05-13T10:09:05.606138+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for front env prod [] {"process_id":24}
+[2026-05-13T10:09:05.607123+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin env dev [] {"process_id":24}
+[2026-05-13T10:09:05.607194+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin-api env dev [] {"process_id":24}
+[2026-05-13T10:09:05.607252+02:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for front env dev [] {"process_id":24}
+[2026-05-13T04:20:02.232707-04:00] ps_checkout.INFO: ExecKernelCacheClearer: Successfully cleared cache for prod env admin [] {"process_id":90}
+[2026-05-13T04:20:08.402685-04:00] ps_checkout.INFO: ExecKernelCacheClearer: Successfully warmed up cache for admin env prod [] {"process_id":90}
+[2026-05-13T04:20:08.402803-04:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin-api env prod [] {"process_id":90}
+[2026-05-13T04:20:08.402853-04:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for front env prod [] {"process_id":90}
+[2026-05-13T04:20:08.881701-04:00] ps_checkout.INFO: ExecKernelCacheClearer: Successfully cleared cache for dev env admin [] {"process_id":90}
+[2026-05-13T04:20:08.881814-04:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for admin-api env dev [] {"process_id":90}
+[2026-05-13T04:20:08.881851-04:00] ps_checkout.DEBUG: SymfonyCacheClearer: No symfony cache to clear for front env dev [] {"process_id":90}

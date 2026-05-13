@@ -1,0 +1,66 @@
+version: '3.9'
+
+services:
+  mysql:
+    container_name: some-mysql
+    image: mysql:5.7
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: admin
+      MYSQL_DATABASE: prestashop
+    ports:
+      - "3306:3306"
+    networks:
+      - prestashop_network
+
+      
+    volumes:
+      - dbdata:/var/lib/mysql
+
+  prestashop:
+    container_name: prestashop
+    image: prestashop/prestashop:latest
+    restart: unless-stopped
+    depends_on:
+      - mysql
+    ports:
+      - "8080:80"
+    environment:
+      DB_SERVER: mysql
+      DB_NAME: prestashop
+      DB_USER: root
+      DB_PASSWD: admin
+      PS_FOLDER_ADMIN: admin4577
+      PS_FOLDER_INSTALL: install4577
+      PS_DEV_MODE: 1
+    networks:
+      - prestashop_network
+
+    # IMPORTANT
+    # this gives you FULL access to all files
+    volumes:
+      - ./prestashop:/var/www/html
+
+    # optional but recommended on Linux
+    user: "${UID:-1000}:${GID:-1000}"
+
+  phpmyadmin:
+    container_name: phpmyadmin
+    image: phpmyadmin/phpmyadmin
+    restart: unless-stopped
+    depends_on:
+      - mysql
+    ports:
+      - "8081:80"
+    environment:
+      PMA_HOST: mysql
+      PMA_PORT: 3306
+      PMA_ARBITRARY: 1
+    networks:
+      - prestashop_network
+
+networks:
+  prestashop_network:
+
+volumes:
+  dbdata:
